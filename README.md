@@ -34,8 +34,8 @@
 |~~CPPE-5~~|[CPPE-5: Medical Personal Protective Equipment Dataset](https://link.springer.com/article/10.1007/s42979-023-01748-7)|None|2021|[Github](https://github.com/Rishit-dagli/CPPE-Dataset)||
 |PPE|[Vision language model for interpretable and fine-grained detection of safety compliance in diverse workplaces](https://www.sciencedirect.com/science/article/pii/S0957417424026368#b55)|24,924|2022|[Roboflow](https://universe.roboflow.com/personal-protective-equipment/ppes-kaxsi)|[noise](https://blog.roboflow.com/handling-unbalanced-classes/)|
 |SH17|[SH17: A Dataset for Human Safety and Personal Protective Equipment Detection in Manufacturing Industry](https://arxiv.org/abs/2407.04590)|8,099|2024|[Github](https://github.com/ahmadmughees/sh17dataset)||
-|PPE-Detection-Pose||PPE-Detection-Pose|[Pose-guided anchoring for detecting proper use of personal protective equipment](https://www.sciencedirect.com/science/article/pii/S092658052100279X)|932|2021|[Github](https://github.com/ruoxinx/PPE-Detection-Pose?tab=readme-ov-file#CPPE-Dataset)||
-|932|2021|[Github](https://github.com/ruoxinx/PPE-Detection-Pose?tab=readme-ov-file#CPPE-Dataset)||
+|PPE-Detection-Pose|[Pose-guided anchoring for detecting proper use of personal protective equipment](https://www.sciencedirect.com/science/article/pii/S092658052100279X)|932|2021|[Github](https://github.com/ruoxinx/PPE-Detection-Pose?tab=readme-ov-file#CPPE-Dataset)||
+
 <br>
 
 # Expriment
