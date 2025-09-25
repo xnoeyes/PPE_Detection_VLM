@@ -36,3 +36,23 @@
 |SH17|[SH17: A Dataset for Human Safety and Personal Protective Equipment Detection in Manufacturing Industry](https://arxiv.org/abs/2407.04590)|8,099|2024|[Github](https://github.com/ahmadmughees/sh17dataset)||
 
 <br>
+
+# Expriment
+
+## 1. Pose Estimation Model 
+
+성능 평가 결과 (YOLOv8-Pose)
+| Metric  | Value   |
+|---------|---------|
+| AP      | 0.4850  |
+| AP(L)   | 0.6205  |
+| AP(M)   | 0.3828  |
+| AP50    | 0.7559  |
+| AP75    | 0.5257  |
+| AR      | 0.5458  |
+| AR(L)   | 0.6878  |
+| AR(M)   | 0.4436  |
+| AR50    | 0.7916  |
+| AR75    | 0.5908  |
+
+## 2. Image Crop
