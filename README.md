@@ -41,7 +41,8 @@
 
 ## 1. Pose Estimation Model 
 
-성능 평가 결과 (YOLOv8-Pose)
+###성능 평가 결과 (YOLOv8-Pose)
+
 | Metric  | Value   |
 |---------|---------|
 | AP      | 0.4850  |
@@ -54,5 +55,7 @@
 | AR(M)   | 0.4436  |
 | AR50    | 0.7916  |
 | AR75    | 0.5908  |
+
+---
 
 ## 2. Image Crop
