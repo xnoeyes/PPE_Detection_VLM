@@ -42,9 +42,9 @@
 
 ## 1. Pose Estimation Model 
 
-### 성능 평가 결과 (YOLOv8-Pose)
+### Baseline Evaluation (COCO 2017 Keypoint)
 
-The experiment was conducted on the **COCO 2017 Keypoint (val2017)** dataset.
+This experiment measures the **general keypoint detection performance** of YOLOv8-Pose on the COCO 2017 Keypoint (val2017) dataset.
 
 ```
 datasets/
@@ -78,5 +78,20 @@ datasets/
   
 ---
 
-## 2. Image Crop
--ing
+### Custom Evaluation (CPPE Dataset with Derived Bounding Boxes)
+
+This experiment evaluates YOLOv8-Pose **in a PPE detection scenario** using the **Construction Personal Protective Equipment (CPPE) Dataset**.  
+
+```
+datasets/
+│
+├─ Annotations/      
+│   ├─ 000001.xml
+│   ├─ 000002.xml
+│   └─ ...
+│
+├─ JPEGImages/      
+│   ├─ 000001.jpg
+│   ├─ 000002.jpg
+│   └─ ...
+```
