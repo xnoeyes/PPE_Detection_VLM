@@ -1,13 +1,5 @@
 import cv2
 
-def xyxy_to_rotated(box_xyxy, theta=0.0):
-    xmin, ymin, xmax, ymax = box_xyxy
-    cx = (xmin + xmax) / 2
-    cy = (ymin + ymax) / 2
-    w = xmax - xmin
-    h = ymax - ymin
-    return [cx, cy, w, h, theta]
-
 def iou_rotate(box_1, box_2):
     area1 = box_1[2] * box_1[3]
     area2 = box_2[2] * box_2[3]
