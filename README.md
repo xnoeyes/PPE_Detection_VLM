@@ -38,7 +38,7 @@
 
 <br>
 
-# Expriment
+# Experiment
 
 ## 1. Pose Estimation Model 
 
