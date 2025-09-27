@@ -46,6 +46,7 @@
 
 This experiment measures the **general keypoint detection performance** of YOLOv8-Pose on the COCO 2017 Keypoint (val2017) dataset.
 
+Dataset structure
 ```
 datasets/
 │
@@ -58,6 +59,7 @@ datasets/
 └─ person_keypoints_val2017.json 
 ```
 
+Evaluation results
 | Metric  | Value   |
 |---------|---------|
 | AP      | 0.4850  |
@@ -82,6 +84,7 @@ datasets/
 
 This experiment evaluates YOLOv8-Pose **in a PPE detection scenario** using the **Construction Personal Protective Equipment (CPPE) Dataset**.  
 
+Dataset structure
 ```
 datasets/
 │
@@ -95,3 +98,13 @@ datasets/
 │   ├─ 000002.jpg
 │   └─ ...
 ```
+
+Evaluation results
+| Metric            | Score |
+|-------------------|-------|
+| Overall Mean IoU | 0.455 |
+| Hardhat Mean IoU | 0.475 |
+| Vest Mean IoU    | 0.462 |
+
+**Notes**
+- `IoU (Intersection over Union)` measures the overlap between predicted bounding boxes and ground-truth boxes
