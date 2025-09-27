@@ -44,7 +44,19 @@
 
 ### 성능 평가 결과 (YOLOv8-Pose)
 
-본 실험은 **COCO 2017 데이터셋**을 기반으로 진행되었습니다.  
+The experiment was conducted on the **COCO 2017 Keypoint (val2017)** dataset.
+
+```
+datasets/
+│
+├─ val2017/ 
+│ ├─ 000000000139.jpg
+│ ├─ 000000000285.jpg
+│ └─ ...
+│
+└─ annotations/
+└─ person_keypoints_val2017.json 
+```
 
 | Metric  | Value   |
 |---------|---------|
@@ -59,6 +71,11 @@
 | AR50    | 0.7916  |
 | AR75    | 0.5908  |
 
+**Notes**
+- `AP` = Average Precision (0.5:0.95 IoU)  
+- `AR` = Average Recall (0.5:0.95 IoU)  
+- `(M)` and `(L)` indicate medium and large objects respectively
+  
 ---
 
 ## 2. Image Crop
