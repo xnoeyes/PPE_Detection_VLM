@@ -108,3 +108,32 @@ datasets/
 
 **Notes**
 - `IoU (Intersection over Union)` measures the overlap between predicted bounding boxes and ground-truth boxes
+
+---
+
+### Custom Evaluation (CPPE Dataset with OKS-based Pose Matching) 
+
+This experiment evaluates YOLOv8-Pose in a PPE detection scenario using the CPPE dataset and OpenPose ground-truth keypoints.
+
+```
+datasets/
+│
+├─ json/      
+│   ├─ 000001_kepoints.json
+│   ├─ 000002_kepoints.json
+│   └─ ...
+│
+├─ pose/      
+│   ├─ 000001_rendered.png
+│   ├─ 000001_rendered.png
+│   └─ ...
+```
+
+**Evaluation results**
+| Metric            | Value |
+|-------------------|-------|
+| TP (count) | 3333 |
+| FP (count) | 162 |
+| FN (count) | 133 |
+| Precision | 0.954 |
+| Recall | 0.962 |
