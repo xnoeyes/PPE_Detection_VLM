@@ -137,3 +137,10 @@ datasets/
 | FN (count) | 133 |
 | Precision | 0.954 |
 | Recall | 0.962 |
+
+평균 OKS: 0.9572
+MATCH 비율: 92.61%
+MISS 비율: 2.89%
+MISS_LOW_OKS 비율: 0.81%
+FP 비율: 3.70%
+
