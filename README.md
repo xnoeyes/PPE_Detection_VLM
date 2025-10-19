@@ -6,21 +6,6 @@
 이 리포지토리는 개인보호장비(Personal Protective Equipment, PPE) 감지 연구를 위한 WorkSpace 입니다
 ```
 
-<br>
-
-## Team Goals
-
-<br>
-
-|목표 항목|성능지표|목표치|
-|:---:|:---:|:---:|
-|개인보호장구류(PPE) 착용 인식 정확도|Accuracy|90% 이상|
-|상황 맥락 정보 생성 유사도|CLIPScore(×10)|3.0 이상|
-|최종 경고 텍스트 생성 유사도|Human Evaluation (1~5점 척도)|4점 이상|
-|모델 응답 시간 (Latency)|TIME|2초 이내|
-
-<br>
-
 # Source
 
 
@@ -83,6 +68,7 @@ datasets/
 ### Custom Evaluation (CPPE Dataset with Derived Bounding Boxes)
 
 This experiment evaluates YOLOv8-Pose **in a PPE detection scenario** using the **Construction Personal Protective Equipment (CPPE) Dataset**.  
+> Bounding boxes were initially generated **using a [formula-based method](https://github.com/ruoxinx/PPE-Detection-Pose?tab=readme-ov-file#CPPE-Dataset)** on the CPPE dataset for baseline evaluation.
 
 **Dataset structure**
 ```
@@ -149,6 +135,7 @@ datasets/
 ### Custom Evaluation (Bounding Box Cropping Method Comparison – Vest Class Only)
 
 This experiment evaluates **keypoint-based bounding box cropping strategies** for the **vest class** on the **CPPE dataset**, comparing **Rotated, Axis, PCA, and Axis-Improved** modes derived from OpenPose keypoints.
+> This experiment follows the [formula-based bounding box study](https://github.com/ruoxinx/PPE-Detection-Pose?tab=readme-ov-file#CPPE-Dataset), extending it to keypoint-derived boxes.
 
 **IoU Summary (Vest Class Only)**  
 | Mode | Mean IoU | Notes |
