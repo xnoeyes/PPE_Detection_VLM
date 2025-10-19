@@ -68,7 +68,7 @@ datasets/
 ### Custom Evaluation (CPPE Dataset with Derived Bounding Boxes)
 
 This experiment evaluates YOLOv8-Pose **in a PPE detection scenario** using the **Construction Personal Protective Equipment (CPPE) Dataset**.  
-> Bounding boxes were initially generated **using a [formula-based method](https://github.com/ruoxinx/PPE-Detection-Pose?tab=readme-ov-file#CPPE-Dataset)** on the CPPE dataset for baseline evaluation.
+> Bounding boxes were initially generated using a [formula-based method](https://github.com/ruoxinx/PPE-Detection-Pose?tab=readme-ov-file#CPPE-Dataset) on the CPPE dataset for baseline evaluation.
 
 **Dataset structure**
 ```
