@@ -129,18 +129,33 @@ datasets/
 │   └─ ...
 ```
 
-**Evaluation results**
-| Metric            | Value |
-|-------------------|-------|
-| TP (count) | 3333 |
-| FP (count) | 162 |
-| FN (count) | 133 |
-| Precision | 0.954 |
-| Recall | 0.962 |
+## **Evaluation Results**
 
-평균 OKS: 0.9572
-MATCH 비율: 92.61%
-MISS 비율: 2.89%
-MISS_LOW_OKS 비율: 0.81%
-FP 비율: 3.70%
+| Metric | Value |
+|:---------------------------|:-------:|
+| **TP (count)** | **3333** |
+| **FP (count)** | **162** |
+| **FN (count)** | **133** |
+| **Precision** | **0.954** |
+| **Recall** | **0.962** |
+| **Average OKS** | **0.9572** |
+| **Match Rate** | **92.61%** |
+| **Miss Rate** | **2.89%** |
+| **Miss (Low OKS)** | **0.81%** |
+| **False Positive Rate** | **3.70%** |
+
+---
+
+### Bounding Box Cropping Method Comparison (Vest Class Only)
+
+This experiment evaluates keypoint-based bounding box cropping strategies for the vest class on the CPPE dataset.
+
+**IoU Summary (Vest Class Only)**  
+| Mode | Mean IoU | Notes |
+|:------|:---------:|:------|
+| **Rotated** | 0.570 | Rotation-based bounding box |
+| **Axis** | 0.603 | Axis-aligned box (no rotation) |
+| **PCA** | 0.561 | Principal Component–based orientation |
+| **Axis (Improved)** | **0.708** | After bbox post-processing (aspect-ratio correction & height clamp) |
+
 
