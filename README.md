@@ -146,9 +146,9 @@ datasets/
 
 ---
 
-### Bounding Box Cropping Method Comparison (Vest Class Only)
+### Custom Evaluation (Bounding Box Cropping Method Comparison – Vest Class Only)
 
-This experiment evaluates keypoint-based bounding box cropping strategies for the vest class on the CPPE dataset.
+This experiment evaluates **keypoint-based bounding box cropping strategies** for the **vest class** on the **CPPE dataset**, comparing **Rotated, Axis, PCA, and Axis-Improved** modes derived from OpenPose keypoints.
 
 **IoU Summary (Vest Class Only)**  
 | Mode | Mean IoU | Notes |
@@ -157,5 +157,6 @@ This experiment evaluates keypoint-based bounding box cropping strategies for th
 | **Axis** | 0.603 | Axis-aligned box (no rotation) |
 | **PCA** | 0.561 | Principal Component–based orientation |
 | **Axis (Improved)** | **0.708** | After bbox post-processing (aspect-ratio correction & height clamp) |
+
 
 
