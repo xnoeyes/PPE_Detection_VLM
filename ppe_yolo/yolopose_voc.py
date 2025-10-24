@@ -6,7 +6,7 @@ import cv2
 from scipy.optimize import linear_sum_assignment
 
 from src.head import get_head_box
-from src.upbody import get_upbody_box
+from src.upbody_ex1 import get_upbody_box
 from src.iou import iou_rotate
 
 
@@ -47,10 +47,26 @@ def draw_rotated_box(img, box, color, label=None):
                     cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
 
 
+# Crop and save 
+def save_cropped(img, box, cls_name, img_name, idx, out_root="cropped"):
+    cx, cy, w, h, theta = box
+    os.makedirs(os.path.join(out_root, cls_name), exist_ok=True)
+    x1, y1 = int(cx - w / 2), int(cy - h / 2)
+    x2, y2 = int(cx + w / 2), int(cy + h / 2)
+    crop = img[max(0, y1):min(img.shape[0], y2),
+               max(0, x1):min(img.shape[1], x2)]
+
+    filename = f"pred_{img_name}_{idx}.jpg"
+    cv2.imwrite(os.path.join(out_root, cls_name, filename), crop)
+
+
 # Eval
-def evaluate_dataset(ann_dir, img_dir, model, vis_dir="vis_results", csv_file="iou_results.csv"):
+def evaluate_dataset(ann_dir, img_dir, model, vis_dir="vis_results_base", csv_file="iou_results.csv"):
     os.makedirs(vis_dir, exist_ok=True)
     all_ious = {"hardhat": [], "vest": []}
+
+    crop_root = "cropped"
+    os.makedirs(crop_root, exist_ok=True)
 
     # CSV file
     with open(csv_file, mode="w", newline="") as f:
@@ -63,6 +79,7 @@ def evaluate_dataset(ann_dir, img_dir, model, vis_dir="vis_results", csv_file="i
                 continue
 
             img_file = os.path.join(img_dir, os.path.basename(xml_file).replace(".xml",".jpg"))
+            img_name = os.path.basename(img_file).replace(".jpg", "")
             results = model(img_file)
             img = cv2.imread(img_file)
 
@@ -79,10 +96,12 @@ def evaluate_dataset(ann_dir, img_dir, model, vis_dir="vis_results", csv_file="i
                     head_box = get_head_box(kpts_full)
                     if head_box is not None:
                         pred_boxes.append({"cls":"hardhat","bbox":head_box})
+                        save_cropped(img, head_box, "hardhat", img_name, pid, crop_root)
 
                     upbody_box = get_upbody_box(kpts_full)
                     if upbody_box is not None:
                         pred_boxes.append({"cls":"vest","bbox":upbody_box})
+                        save_cropped(img, upbody_box, "vest", img_name, pid, crop_root)
 
             # Draw GT (red) and Pred (blue)
             for gt in gt_boxes:
@@ -128,7 +147,7 @@ def evaluate_dataset(ann_dir, img_dir, model, vis_dir="vis_results", csv_file="i
     else:
         print("No valid IoU matches found.")
 
-
+# Main
 if __name__ == "__main__":
     ann_dir = "vocdatasets/Annotations"
     img_dir = "vocdatasets/JPEGImages"
