@@ -1,0 +1,38 @@
+# ppe_pose.yaml
+train: /home/sen/sen2025/ppe_project/datasets/train/images
+val: /home/sen/sen2025/ppe_project/datasets/val/images
+
+nc: 8
+names:
+  0: person
+  1: face-mask-medical
+  2: glasses
+  3: gloves
+  4: helmet
+  5: shoes
+  6: safety-suit
+  7: safety-vest
+
+# Keypoint configuration
+nkpt: 17
+kpt_shape: [17, 3]   # (num keypoints, dims)
+
+# (Optional) you *can* store names for reference, but YOLO will ignore this
+kpt_names:
+  - nose
+  - left_eye
+  - right_eye
+  - left_ear
+  - right_ear
+  - left_shoulder
+  - right_shoulder
+  - left_elbow
+  - right_elbow
+  - left_wrist
+  - right_wrist
+  - left_hip
+  - right_hip
+  - left_knee
+  - right_knee
+  - left_ankle
+  - right_ankle
