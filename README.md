@@ -1,6 +1,6 @@
 #  VLM 기반의 작업현장 모니터링 모델 개발
 
-<img src="images/architecture2.png" width="600">
+<img src="images/architecture2.png" width="800">
 
 <br>
 
