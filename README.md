@@ -151,6 +151,7 @@ This experiment evaluates **keypoint-based bounding box cropping strategies** fo
 This project fine-tunes a one-stage multi-task model based on YOLOv8-Pose to perform PPE detection (8 classes) and 17-keypoint human pose estimation simultaneously. 
 
 ### 1. Dataset Structure
+```
 datasets/
  ├─ train/
  │   ├─ images/
@@ -158,6 +159,7 @@ datasets/
  └─ val/
      ├─ images/
      └─ labels/
+```
 
 - Train/Val split: 70% / 30%
 - Label format: class cx cy w h + (17 × keypoints x, y, v)
