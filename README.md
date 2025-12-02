@@ -140,10 +140,10 @@ This experiment evaluates **keypoint-based bounding box cropping strategies** fo
 **IoU Summary (Vest Class Only)**  
 | Mode | Mean IoU | Notes |
 |:------|:---------:|:------|
-| **Rotated** | 0.570 | Rotation-based bounding box |
-| **Axis** | 0.603 | Axis-aligned box (no rotation) |
-| **PCA** | 0.561 | Principal Component–based orientation |
-| **Axis (Improved)** | **0.708** | After bbox post-processing (aspect-ratio correction & height clamp) |
+| Rotated | 0.570 | Rotation-based bounding box |
+| Axis | 0.603 | Axis-aligned box (no rotation) |
+| PCA | 0.561 | Principal Component–based orientation |
+| Axis (Improved) | 0.708 | After bbox post-processing (aspect-ratio correction & height clamp) |
 
 ---
 
