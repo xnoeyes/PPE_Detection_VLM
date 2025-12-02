@@ -145,5 +145,75 @@ This experiment evaluates **keypoint-based bounding box cropping strategies** fo
 | **PCA** | 0.561 | Principal Component–based orientation |
 | **Axis (Improved)** | **0.708** | After bbox post-processing (aspect-ratio correction & height clamp) |
 
+---
+
+# One-Stage Multi-Task Fine-Tuning
+This project fine-tunes a one-stage multi-task model based on YOLOv8-Pose to perform PPE detection (8 classes) and 17-keypoint human pose estimation simultaneously. 
+
+### 1. Dataset Structure
+datasets/
+ ├─ train/
+ │   ├─ images/
+ │   └─ labels/
+ └─ val/
+     ├─ images/
+     └─ labels/
+
+- Train/Val split: 70% / 30%
+- Label format: class cx cy w h + (17 × keypoints x, y, v)
+
+### 2. Class Remapping
+
+Original PPE class indices were inconsistent; therefore, all detection classes were remapped to a unified 0–7 range.
+
+Final detection classes: 8
+Keypoints: 17 COCO-format keypoints (unchanged)
+
+---
+## Results
+### 1. Inference Performance
+
+Average inference time: 59.91 ms per image
+(approximately 0.06 seconds per frame)
+FPS: 16.69
+(processes about 16–17 frames per second, close to real-time CCTV performance)
+
+### 2. Training and Validation Loss Trends
+
+| Metric            | Epoch 1 | Epoch 100 |
+|-------------------|---------|-----------|
+| Train Box Loss    | 1.03    | 0.46      |
+| Train Pose Loss   | 3.18    | 2.24      |
+| Train Cls Loss    | 1.42    | 0.29      |
+| Train DFL Loss    | 1.32    | 0.89      |
+| Train Obj Loss    | 0.35    | 0.18      |
+| Val Box Loss      | 1.23    | 0.90      |
+| Val Pose Loss     | 3.80    | 2.24      |
+| Val Cls Loss      | 1.48    | 0.29      |
+
+- Box, Cls, and Obj losses show stable improvement.
+- Pose loss decreases but with a smaller improvement margin.
+
+### 3. Detection (Bounding Box) Performance
+
+| Metric        | Epoch 1 | Epoch 100 |
+|---------------|---------|-----------|
+| Precision(B)  | 0.48    | 0.71–0.80 |
+| Recall(B)     | 0.33    | 0.55–0.57 |
+| mAP50(B)      | 0.31    | 0.60–0.61 |
+| mAP50-95(B)   | 0.17    | 0.38–0.39 |
+
+- Detection performance shows clear improvements across all metrics.
+
+### 4. Keypoint Performance
+
+| Metric        | Epoch 1 | Epoch 100 |
+|---------------|---------|-----------|
+| Precision(P)  | 0.336   | 0.094     |
+| Recall(P)     | 0.067   | 0.077     |
+| mAP50(P)      | 0.065   | 0.074     |
+| mAP50-95(P)   | 0.028   | 0.053     |
 
 
+- Overall keypoint performance remains low.
+- Minor improvements observed, but performance is limited due to dataset characteristics (PPE-focused distribution and limited keypoint annotations).
