@@ -224,8 +224,11 @@ FPS: 16.69
 ---
 # Qualitative Results
 
-### Sample 1
 <p float="left"> <img src="images/1_base.png" width="45%" /> <img src="images/1_result.png" width="45%" /> </p>
-
-### Sample 2
 <p float="left"> <img src="images/2_base.png" width="45%" /> <img src="images/2_result.png" width="45%" /> </p>
+
+---
+# Future Work
+
+- Improve the performance of the One-Stage model through architectural refinement and targeted optimization strategies.
+- Integrate modules (B) and (C) within the One-Stage framework to evaluate the overall system performance in a unified pipeline.
