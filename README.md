@@ -219,3 +219,11 @@ FPS: 16.69
 
 - Overall keypoint performance remains low.
 - Minor improvements observed, but performance is limited due to dataset characteristics (PPE-focused distribution and limited keypoint annotations).
+
+---
+# Qualitative Results
+
+### Sample 1
+<p float="left"> <img src="images/1_base.png" width="45%" /> <img src="images/1_result.png" width="45%" /> </p>
+### Sample 2
+<p float="left"> <img src="images/2_base.png" width="45%" /> <img src="images/2_result.png" width="45%" /> </p>
