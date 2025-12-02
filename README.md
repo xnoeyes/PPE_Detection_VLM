@@ -1,12 +1,11 @@
 #  VLM 기반의 작업현장 모니터링 모델 개발
 
-<img src="images/architecture2.png" width="800">
-
 <br>
 
 ```
 이 리포지토리는 개인보호장비(Personal Protective Equipment, PPE) 감지 연구를 위한 WorkSpace 입니다
 ```
+<img src="images/architecture2.png" width="1000">
 
 # Source
 
