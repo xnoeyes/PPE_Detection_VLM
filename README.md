@@ -3,7 +3,7 @@
 <br>
 
 ```
-이 리포지토리는 개인보호장비(Personal Protective Equipment, PPE) 감지 연구를 위한 WorkSpace 입니다
+본 리포지토리는 개인보호장비(Personal Protective Equipment, PPE) 감지 연구를 위한 워크스페이스입니다. 이 중에서도 (A) 모듈을 중심으로 구성되어 있습니다.
 ```
 <img src="images/architecture2.png" width="1000">
 
