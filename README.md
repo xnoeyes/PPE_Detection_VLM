@@ -128,7 +128,7 @@ datasets/
 | Average OKS | 0.9572 |
 | Match Rate | 92.61% |
 | Miss Rate | 2.89% |
-| Miss (Low OKS* | 0.81% |
+| Miss (Low OKS) | 0.81% |
 | False Positive Rate | 3.70% |
 
 ---
@@ -232,3 +232,7 @@ FPS: 16.69
 
 - Improve the performance of the One-Stage model through architectural refinement and targeted optimization strategies.
 - Integrate modules (B) and (C) within the One-Stage framework to evaluate the overall system performance in a unified pipeline.
+
+---
+# Achievements & Awards
+- **2025 개척학기제 최우수상** 🏆 
